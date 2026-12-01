@@ -28,7 +28,7 @@ python3 identify.py 1.014678031604201
 Le dernier cas montre que le filtre écarte bien les fausses identifications.
 
 - **Précision.** Une relation n'est crédible que si ses coefficients utilisent nettement moins de chiffres que la donnée. Avec 16 chiffres, on peut identifier $\pi^4/96$, mais pas une combinaison de cinq constantes.
-- **Base de constantes.** L'algorithme ne trouve que ce qui est dans sa liste. Pour un résultat comme $\pi^4/96$, on peut aussi l'appeler directement avec `mpmath.identify(x, ['pi**4'])`, qui utilise PSLQ et renvoie `(1/96)*pi**4`.
+- **Base de constantes.** L'algorithme ne trouve que ce qui est dans sa liste. Pour un résultat comme $\pi^4/96$, on peut aussi l'appeler directement avec `mpmath.identify(pi**4/96, ['pi', 'e'])`, qui utilise PSLQ et retourne `(pi**4)/(2**5*3)`.
 
 ```
 >>> import mpmath as mp
