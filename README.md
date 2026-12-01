@@ -1,7 +1,7 @@
 # identify
 Inverse symbolic identification
 
-Retrouver une constante à partir de sa valeur décimale s'appelle l'**identification symbolique inverse**. L'outil standard est un **algorithme de relation entière** : LLL ou PSLQ (PSLQ est celui de Ferguson et Bailey).
+Retrouver une constante à partir de sa valeur décimale s'appelle l'**identification symbolique inverse**. L'outil standard est un **algorithme de relation entière** : LLL (Lenstra–Lenstra–Lovász) ou PSLQ (PSLQ est celui de Ferguson et Bailey).
 
 **Principe.** On choisit une constante candidate $c$, par exemple $\pi^4$. On cherche ensuite des entiers $(a, b, d)$ petits tels que
 
