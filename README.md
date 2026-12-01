@@ -5,7 +5,7 @@ Retrouver une constante à partir de sa valeur décimale s'appelle l'**identific
 
 **Principe.** On choisit une constante candidate $c$, par exemple $\pi^4$. On cherche ensuite des entiers $(a, b, d)$ petits tels que
 
-$$a\,x + b\,c + d \approx 0$$
+$$a\ x + b\ c + d \approx 0$$
 
 à la précision des données. Pour cela, on construit un réseau de vecteurs entiers : chaque vecteur combine un vecteur unité et $\mathrm{round}(10^{15}\cdot\text{valeur})$. Si une relation à petits coefficients existe, elle correspond à un vecteur très court de ce réseau, et LLL le trouve en temps polynomial. Ici, LLL renvoie $(96, -1, 0)$, c'est-à-dire $96x - \pi^4 = 0$.
 
