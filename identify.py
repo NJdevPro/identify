@@ -136,6 +136,21 @@ def constantes():
     c["j11"] = mp.besseljzero(1, 1)  # 1er zéro de J1
     c["|a1|"] = -mp.airyaizero(1)  # 1er zéro d'Airy (puits triangulaire)
 
+    # --- rayonnement du corps noir (loi de Wien)
+    c["x_Wien_lambda"] = 5 + mp.lambertw(-5 * mp.exp(-5)).real  # loi de Wien en longueur d'onde, 4.965...
+    c["x_Wien_nu"] = 3 + mp.lambertw(-3 * mp.exp(-3)).real  # loi de Wien en fréquence, 2.821...
+
+    # --- physique statistique, chaos, cristaux
+    c["Madelung_NaCl"] = mpf("1.74756459463318219063621203554439")
+    c["delta_Feigenbaum"] = mpf("4.66920160910299067185320382046620161725818557747577")
+    c["alpha_Feigenbaum"] = mpf("2.50290787509589282228390287321821578638127137672715")
+    c["Laplace_limit"] = mpf("0.66274341934918158097474209710925290705623354911502")  # limite de Laplace (équation de Kepler)
+
+    # --- constantes mesurées (CODATA 2022) : seulement ~10 chiffres exacts,
+    #     identifiables seulement si x a été calculé avec la même valeur.
+    c["alpha"] = 1 / mpf("137.035999177")  # constante de structure fine
+    c["m_p/m_e"] = mpf("1836.152673426")
+
     return c
 
 
